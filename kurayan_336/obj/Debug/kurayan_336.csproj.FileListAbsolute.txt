@@ -1,0 +1,12 @@
+C:\Users\stud\Downloads\kurayan_336\obj\Debug\kurayan_336.csproj.AssemblyReference.cache
+C:\Users\stud\Downloads\kurayan_336\obj\Debug\kurayan_336.csproj.SuggestedBindingRedirects.cache
+C:\Users\stud\Downloads\kurayan_336\obj\Debug\SimpleTriangleChecker.Form1.resources
+C:\Users\stud\Downloads\kurayan_336\obj\Debug\kurayan_336.Properties.Resources.resources
+C:\Users\stud\Downloads\kurayan_336\obj\Debug\kurayan_336.csproj.GenerateResource.cache
+C:\Users\stud\Downloads\kurayan_336\obj\Debug\kurayan_336.csproj.CoreCompileInputs.cache
+C:\Users\stud\Downloads\kurayan_336\bin\Debug\kurayan_336.exe.config
+C:\Users\stud\Downloads\kurayan_336\bin\Debug\kurayan_336.exe
+C:\Users\stud\Downloads\kurayan_336\bin\Debug\kurayan_336.pdb
+C:\Users\stud\Downloads\kurayan_336\obj\Debug\kurayan_336.exe
+C:\Users\stud\Downloads\kurayan_336\obj\Debug\kurayan_336.pdb
+C:\Users\stud\Downloads\kurayan_336\obj\Debug\WindowsFormsApp1.Form1.resources
